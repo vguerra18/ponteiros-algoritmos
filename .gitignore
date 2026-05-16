@@ -1,0 +1,28 @@
+# Compiled files
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# Executables
+exer*
+!exer*.c
+!exer*.cpp
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+
+# Debug files
+*.dSYM/
+*.su
+*.gch
